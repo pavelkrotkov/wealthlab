@@ -30,7 +30,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
-      - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884 # v10.3.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
           enable-cache: false
       - run: uv sync --frozen --dev --extra benchmarks
@@ -41,4 +41,4 @@ jobs:
       - run: uv run --no-sync pytest --cov --cov-report=term-missing --basetemp=.runtime/pytest
       - run: uv run --no-sync pip-audit --cache-dir .cache/pip-audit
       - run: uv run --no-sync zizmor .github/workflows
-      - uses: raven-actions/actionlint@3d39aea434753780c3b3d4a1a31c854b4dbf49d7 # v2
+      - uses: raven-actions/actionlint@b2c081142d48083ced1b35912160cab58b91b816 # v2
